@@ -1,16 +1,23 @@
-## Hi there 👋
+# Gedala Charan Kumar
 
-<!--
-**CharanKumar-07/CharanKumar-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer science student | Exploring agentic AI, data and software**
 
-Here are some ideas to get you started:
+Building practical software while learning how data and intelligent systems can create useful experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of interest
+
+Agentic AI · Data science · Data engineering · Software development
+
+## Featured project
+
+### MuNews
+
+A news app project with a Flutter client and a Python/FastAPI backend. Its structure includes article, search, interests and account screens.
+
+**Project stack:** Flutter · Dart · Python · FastAPI · SQLAlchemy · PostgreSQL
+
+## Toolkit
+
+**Languages:** Python, Dart
+
+**Frameworks and data:** Flutter, FastAPI, SQLAlchemy, PostgreSQL
